@@ -37,20 +37,18 @@ async function sendMessage(message) {
     try {
 
         const response = await fetch(
-            "http://localhost:5000/api/chat",
-            {
-                method: "POST",
-
-                headers: {
-                    "Content-Type": "application/json"
-                },
-
-                body: JSON.stringify({
-                    message: message,
-                    history: chatHistory.slice(-10)
-                })
-            }
-        );
+    "https://growfinix-student-task-manager-75gy.onrender.com/api/chat",
+    {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            message: message,
+            history: chatHistory.slice(-10)
+        })
+    }
+);
 
         const data = await response.json();
 
