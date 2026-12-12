@@ -417,3 +417,20 @@ footer {
     border: none !important;
     outline: none !important;
 }
+/* Small Delete Icon */
+
+.delete-button {
+    background: transparent;
+    border: none;
+    color: #999;
+    font-size: 16px;
+    padding: 6px;
+    margin-left: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.delete-button:hover {
+    color: #e74c3c;
+    background: #fff0f0;
+}

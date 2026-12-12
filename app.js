@@ -80,6 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             taskDetails.append(title, date, priority, status);
 
+            // Complete / Incomplete Button
             const toggleButton = document.createElement("button");
 
             toggleButton.type = "button";
@@ -100,7 +101,27 @@ document.addEventListener("DOMContentLoaded", () => {
                 displayTasks();
             });
 
-            taskCard.append(taskDetails, toggleButton);
+            
+                // Small Dustbin Delete Icon
+const deleteButton = document.createElement("button");
+
+deleteButton.type = "button";
+deleteButton.innerHTML = "🗑";
+deleteButton.title = "Delete Task";
+deleteButton.className = "delete-button";
+
+deleteButton.addEventListener("click", () => {
+
+    tasks = tasks.filter(item => item.id !== task.id);
+
+    saveTasks();
+    displayTasks();
+});
+            taskCard.append(
+                taskDetails,
+                toggleButton,
+                deleteButton
+            );
 
             taskList.appendChild(taskCard);
         });
