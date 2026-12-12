@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow AI | AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>StudyFlow AI</h2>
+    <p>Student Task Manager</p>
+
+    <nav>
+        <a href="index.html#dashboard">Dashboard</a>
+        <a href="index.html#schedule">Scheduling</a>
+        <a href="index.html#tasks">Tasks</a>
+        <a href="assistant.html" class="active">AI Assistant</a>
+    </nav>
+</div>
+
+<main class="main-content">
+
+    <header>
+        <h1>AI Assistant 🤖</h1>
+        <p>Your personal study and productivity assistant.</p>
+        <a href="index.html" class="back-link">← Back to Dashboard</a>
+    </header>
+
+    <section>
+        <div class="chat-container assistant-chat">
+
+            <div id="chatMessages">
+                <div class="bot-message">
+                    Hello! I'm your AI Assistant.
+                    How can I help you today?
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <button type="button" class="suggestion">How to study effectively?</button>
+                <button type="button" class="suggestion">Give me study tips</button>
+                <button type="button" class="suggestion">How can I manage my time?</button>
+            </div>
+
+            <form id="chatForm">
+                <input type="text" id="chatInput" placeholder="Ask me anything..." required>
+                <button type="submit">Send</button>
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 StudyFlow AI. All Rights Reserved.</p>
+    </footer>
+
+</main>
+
+<script src="chatbot.js"></script>
+
+</body>
+</html>
